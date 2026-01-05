@@ -110,7 +110,7 @@ export default function ContactSection() {
                         onChange={handleChange}
                         required
                         className="bg-white/10 border-white/10 text-white placeholder:text-white/40 focus:border-[#C9A962] rounded-xl h-12"
-                        placeholder="050-0000000"
+                        placeholder="052-557-7802"
                       />
                     </div>
                   </div>
