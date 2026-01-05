@@ -187,7 +187,7 @@ export default function ContactSection() {
               <h3 className="text-2xl font-bold text-white mb-6">או צרו קשר ישירות</h3>
               <div className="space-y-4">
                 <a 
-                  href="tel:+972500000000" 
+                  href="tel:+972525577802" 
                   className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group"
                 >
                   <div className="w-12 h-12 rounded-xl bg-[#722F37]/20 flex items-center justify-center group-hover:bg-[#722F37] transition-colors">
@@ -195,12 +195,12 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <div className="text-white/50 text-sm">טלפון</div>
-                    <div className="text-white font-medium">050-000-0000</div>
+                    <div className="text-white font-medium">052-557-7802</div>
                   </div>
                 </a>
 
                 <a 
-                  href="mailto:alona@example.com" 
+                  href="mailto:alona.maman55@gmail.com" 
                   className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group"
                 >
                   <div className="w-12 h-12 rounded-xl bg-[#722F37]/20 flex items-center justify-center group-hover:bg-[#722F37] transition-colors">
@@ -208,12 +208,12 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <div className="text-white/50 text-sm">אימייל</div>
-                    <div className="text-white font-medium">alona@example.com</div>
+                    <div className="text-white font-medium">alona.maman55@gmail.com</div>
                   </div>
                 </a>
 
                 <a 
-                  href="https://wa.me/972500000000" 
+                  href="https://wa.me/972525577802" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group"
